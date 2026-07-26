@@ -1,0 +1,15 @@
+# Node modules
+frontend/node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ignore large ML model
+ml-api/similarity.pkl
